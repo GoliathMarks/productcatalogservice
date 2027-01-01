@@ -1,3 +1,6 @@
+> Extracted, with history, from [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) (Apache-2.0).
+> Changed here: CI workflow, Dockerfile platform arguments, and the proto path.
+
 # productcatalogservice
 
 Run the following command to restore dependencies to `vendor/` directory:
